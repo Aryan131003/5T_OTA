@@ -70,11 +70,11 @@ A **5T OTA** is a simple yet efficient transconductance amplifier consisting of 
 |-----------|-------|--------|
 | Open Loop Gain | 47 dB | ✅ |
 | CMRR | 76 dB | ✅ |
-| PSRR | -90 dB | ✅ Excellent |
+| PSRR | -90 dB | ✅  |
 | Phase Margin | 72.74° | ✅ |
-| GBW | 156 MHz | ✅ High Speed |
+| GBW | 156 MHz | ✅  |
 | Slew Rate | 100 V/µs | ✅ |
-| Stability | All poles in LHP | ✅ Fully Stable |
+| Stability | All poles in LHP | ✅  |
 
 ---
 
