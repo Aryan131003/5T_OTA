@@ -62,36 +62,7 @@ A **5T OTA** is a simple yet efficient transconductance amplifier consisting of 
 | **DC Analysis** | Bias point verification, transistor operating region check |
 | **Pole-Zero (PZ)** | Full stability analysis — all poles confirmed in LHP |
 
----
 
-## Simulation Results
-
-### AC Response — Gain & Phase
-![AC Response](simulations/Gain.png)
-
-Open loop gain of **47 dB** with GBW of **156 MHz** and phase margin of **72.74°**.
-
-### CMRR
-![CMRR](simulations/CMRR.png)
-
-Common Mode Rejection Ratio of **76 dB** confirming strong rejection of common mode signals.
-
-### PSRR
-![PSRR](simulations/PSRR.png)
-
-Power Supply Rejection Ratio of **-90 dB** confirming excellent rejection of supply noise.
-
-### Pole-Zero Analysis
-![Pole Zero](simulations/PZ.png)
-
-All poles confirmed on the **Left Half Plane** — fully stable system.
-
-### DC Operating Point
-![DC](simulations/DC.png)
-
-All transistors verified in saturation region at correct bias point.
-
----
 
 ## Key Results Summary
 
